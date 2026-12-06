@@ -1,0 +1,8 @@
+# Streamlit UI + live-LLM mode. The CLI demo (demo.py) and tests run on the
+# standard library alone in demo mode — no installs required.
+streamlit>=1.36
+langchain>=0.2
+langchain-core>=0.2
+langchain-openai>=0.1
+openai>=1.30
+python-dotenv>=1.0
